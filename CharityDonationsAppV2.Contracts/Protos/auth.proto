@@ -1,0 +1,61 @@
+syntax = "proto3";
+
+option csharp_namespace = "CharityDonationsAppV2";
+
+package auth;
+
+import "common.proto";
+import "services.proto";
+
+service AuthService {
+  rpc SignUp (SignUpRequest) returns (common.ApiResponseWithData);
+  rpc ConfirmEmail (ConfirmEmailRequest) returns (common.ApiResponse);
+  rpc SignIn (SignInRequest) returns (common.ApiResponseWithData);
+  rpc RefreshToken (RefreshTokenRequest) returns (common.ApiResponseWithData);
+  rpc ChangePassword (ChangePasswordRequest) returns (common.ApiResponse);
+  rpc ForgotPassword (ForgotPasswordRequest) returns (common.ApiResponse);
+  rpc ResetPassword (ResetPasswordRequest) returns (common.ApiResponse);
+}
+
+message SignUpRequest {
+  string first_name = 1;
+  string last_name = 2;
+  string Email = 3;
+  string Password = 4;
+}
+
+message ConfirmEmailRequest {
+  string email = 1;
+  string token = 2;
+}
+
+message SignInRequest {
+  string email = 1;
+  string password = 2;
+}
+
+message SignInResponse {
+  string user_id = 1;
+  repeated string roles = 2;
+  services.Jwt_GenerateTokenResponse token = 3;
+}
+
+message RefreshTokenRequest {
+  string access_token = 1;
+  string refresh_token = 2;
+}
+
+message ChangePasswordRequest {
+  string old_password = 1;
+  string new_password = 2;
+}
+
+message ForgotPasswordRequest {
+  string email = 1;
+}
+
+message ResetPasswordRequest {
+  string email = 1;
+  string Token = 2; 
+  string new_password = 3;
+}

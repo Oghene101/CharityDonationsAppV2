@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+option csharp_namespace = "CharityDonationsAppV2";
+
+package kyc;
+
+import "common.proto";
+
+service KycService {
+  rpc AddBvn (AddBvnRequest) returns (common.ApiResponse);
+  rpc AddNin (AddNinRequest) returns (common.ApiResponse);
+  rpc AddAddress (AddAddressRequest) returns (common.ApiResponse);
+}
+
+message AddBvnRequest {
+  string bvn = 1;
+}
+
+message AddNinRequest {
+  string nin = 1;
+}
+
+message AddAddressRequest {
+  string house_number = 1;
+  string landmark = 2;
+  string street = 3;
+  string lga = 4;
+  string city = 5;
+  string state = 6;
+  string country = 7;
+}

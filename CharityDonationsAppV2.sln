@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CharityDonationsAppV2.Presentation", "CharityDonationsAppV2.Presentation\CharityDonationsAppV2.Presentation.csproj", "{D3192B14-99F3-442C-B61B-CED75112E95A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{66CC738B-E9B5-466D-B38B-469F7B1AC902}"
+	ProjectSection(SolutionItems) = preProject
+		Directory.Build.props = Directory.Build.props
+		Directory.Packages.props = Directory.Packages.props
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{9AEECE35-8FF7-4EA0-B835-67D313E622D0}"
+	ProjectSection(SolutionItems) = preProject
+		Directory.Build.props = Directory.Build.props
+		Directory.Packages.props = Directory.Packages.props
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CharityDonationsAppV2.Contracts", "CharityDonationsAppV2.Contracts\CharityDonationsAppV2.Contracts.csproj", "{2C4B6903-CCCE-4EF4-BE42-995A1A29ADE0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CharityDonationsAppV2.Application", "CharityDonationsAppV2.Application\CharityDonationsAppV2.Application.csproj", "{F8E2DC14-C263-4F84-81B4-4C9D174A460E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CharityDonationsAppV2.Domain", "CharityDonationsAppV2.Domain\CharityDonationsAppV2.Domain.csproj", "{19C35DD7-72BE-4F50-B641-1D87B3801B25}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CharityDonationsAppV2.Infrastructure", "CharityDonationsAppV2.Infrastructure\CharityDonationsAppV2.Infrastructure.csproj", "{A279174E-3A64-463C-9B63-101C4C156DE2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3192B14-99F3-442C-B61B-CED75112E95A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3192B14-99F3-442C-B61B-CED75112E95A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3192B14-99F3-442C-B61B-CED75112E95A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3192B14-99F3-442C-B61B-CED75112E95A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2C4B6903-CCCE-4EF4-BE42-995A1A29ADE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C4B6903-CCCE-4EF4-BE42-995A1A29ADE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C4B6903-CCCE-4EF4-BE42-995A1A29ADE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C4B6903-CCCE-4EF4-BE42-995A1A29ADE0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8E2DC14-C263-4F84-81B4-4C9D174A460E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8E2DC14-C263-4F84-81B4-4C9D174A460E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8E2DC14-C263-4F84-81B4-4C9D174A460E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8E2DC14-C263-4F84-81B4-4C9D174A460E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19C35DD7-72BE-4F50-B641-1D87B3801B25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19C35DD7-72BE-4F50-B641-1D87B3801B25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19C35DD7-72BE-4F50-B641-1D87B3801B25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19C35DD7-72BE-4F50-B641-1D87B3801B25}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A279174E-3A64-463C-9B63-101C4C156DE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A279174E-3A64-463C-9B63-101C4C156DE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A279174E-3A64-463C-9B63-101C4C156DE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A279174E-3A64-463C-9B63-101C4C156DE2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D3192B14-99F3-442C-B61B-CED75112E95A} = {66CC738B-E9B5-466D-B38B-469F7B1AC902}
+		{2C4B6903-CCCE-4EF4-BE42-995A1A29ADE0} = {66CC738B-E9B5-466D-B38B-469F7B1AC902}
+		{F8E2DC14-C263-4F84-81B4-4C9D174A460E} = {66CC738B-E9B5-466D-B38B-469F7B1AC902}
+		{19C35DD7-72BE-4F50-B641-1D87B3801B25} = {66CC738B-E9B5-466D-B38B-469F7B1AC902}
+		{A279174E-3A64-463C-9B63-101C4C156DE2} = {66CC738B-E9B5-466D-B38B-469F7B1AC902}
+	EndGlobalSection
+EndGlobal

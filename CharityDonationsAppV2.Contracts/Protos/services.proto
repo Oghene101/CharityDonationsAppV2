@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option csharp_namespace = "CharityDonationsAppV2";
+
+package services;
+
+import "common.proto";
+
+message Jwt_GenerateTokenResponse {
+  string access_token = 1;
+  int32 expire_minutes = 2;
+  string refresh_token = 3;
+}

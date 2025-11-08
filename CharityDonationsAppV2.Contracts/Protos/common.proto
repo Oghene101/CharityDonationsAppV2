@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+option csharp_namespace = "CharityDonationsAppV2";
+
+package common;
+
+import "google/protobuf/any.proto";
+
+message Error {
+  string code = 1;
+  string message = 2;
+}
+
+message ApiResponse {
+  bool is_success = 1;
+  int32 status_code = 2;
+  string message = 3;
+  repeated Error errors = 4;
+}
+
+
+message ApiResponseWithData {
+  bool is_success = 1;
+  int32 status_code = 2;
+  string message = 3;
+  repeated Error errors = 4;
+  google.protobuf.Any data = 5;
+}
+
+message GuidValue {
+  string value = 1;
+}

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option csharp_namespace = "CharityDonationsAppV2";
+
+package admin;
+
+import "common.proto";
+
+service AdminService {
+  rpc SendEmailConfirmation (SendEmailConfirmationRequest) returns (common.ApiResponse);
+  rpc FastForwardLockOutEnd (FastForwardLockOutEndRequest) returns (common.ApiResponse);
+}
+
+message SendEmailConfirmationRequest {
+  string email = 1;
+}
+
+message FastForwardLockOutEndRequest {
+  string email = 1;
+}
